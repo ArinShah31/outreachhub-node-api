@@ -1,0 +1,30 @@
+{
+  "name": "outreachhub-node-api",
+  "version": "1.0.0",
+  "description": "Pure Node.js + Express APIs for OutreachHub project (backend milestone)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArinShah31/outreachhub-node-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ArinShah31/outreachhub-node-api/issues"
+  },
+  "homepage": "https://github.com/ArinShah31/outreachhub-node-api#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.21.0"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "info": {
+    "name": "OutreachHub Node.js API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\"username\":\"editor\",\"password\":\"arin2025\"}" },
+        "url": "http://localhost:3000/api/users/login"
+      }
+    },
+    {
+      "name": "Get All Contacts",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "http://localhost:3000/api/contacts"
+      }
+    }
+  ],
+  "variable": [{ "key": "token", "value": "" }]
+}
